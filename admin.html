@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel – Crochet Store</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<h2>🛠 Crochet Store – Admin Panel</h2>
+
+<div class="box">
+  <h3>Add New Product</h3>
+
+  <input id="name" placeholder="Product Name">
+  <input id="price" placeholder="Price">
+  <input id="img" placeholder="Image path (images/example.jpg)">
+
+  <button onclick="addProduct()">Add Product</button>
+</div>
+
+<div class="box">
+  <h3>Existing Products</h3>
+  <div id="productList"></div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
